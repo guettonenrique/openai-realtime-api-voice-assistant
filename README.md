@@ -58,7 +58,7 @@ sequenceDiagram
 ## Run it on Replit
 
 1. Push this repo to GitHub, then in Replit choose **Import from GitHub**.
-2. Replit reads `.replit` and `replit.nix`, selects the Node 24 module, and installs the dependencies listed in `package.json`.
+2. Replit reads `.replit` and `replit.nix`, selects the Node 22 module, and installs the dependencies listed in `package.json`.
 3. Open **Secrets** (the padlock in the Tools pane) and add at minimum:
 
    ```
