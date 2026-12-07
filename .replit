@@ -1,5 +1,5 @@
 entrypoint = "index.js"
-modules = ["nodejs-20"]
+modules = ["nodejs-24"]
 hidden = [".config", "package-lock.json"]
 
 [gitHubImport]
